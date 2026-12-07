@@ -1,0 +1,27 @@
+import { createRouter, createWebHistory } from "vue-router";
+import CustomError from "../pages/errors/CustomError.vue";
+import PostIndex from "../pages/posts/PostIndex.vue";
+
+const routes = [
+  {
+    path: '/',
+    redirect: '/posts'      // path로 설정된 경로로 이동할때 재연결
+  },
+  {
+    path: '/posts',         // 라이팅 경로 설정
+    component : PostIndex   // 해당 경로로 이동할때 랜더링할 컴포넌트 지정
+  },
+  {
+    path: '/errors',
+    component : CustomError
+  }
+];
+
+// 라우터 인스턴스 생성
+const router = createRouter({
+  history: createWebHistory(),
+  routes,
+});
+ 
+export default router;
+
