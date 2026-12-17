@@ -18,7 +18,7 @@ const handleSubmit = () => {
   validErrors.value.email = loginValidator.email(loginForm.value.email);  
   validErrors.value.password = loginValidator.password(loginForm.value.password);
   
-  if(validErrors.value.email || validErrors.value.password){    
+  if(validErrors.value.email || validErrors.value.password){        
     // 유효성 검사 실패시, handleSubmit() 처리 종료
     return;
   }
